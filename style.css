@@ -348,3 +348,10 @@ body {
     object-fit: cover; /* Cắt cúp ảnh thông minh để không bị méo hay bẹp hình */
     border-radius: 8px; /* Bo tròn nhẹ 4 góc ảnh cho đẹp */
 }
+* {
+  box-sizing: border-box;
+}
+
+img, iframe, video, table {
+  max-width: 100%;
+}
