@@ -329,4 +329,31 @@ body {
     .form-dang-ky {
         padding: 16px;
     }
+    /* ===== SUA LOI BO CUC ANH ===== */
+.thu-vien-anh {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    align-items: start;
+    width: 100%;
+}
+
+.thu-vien-anh img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    border-radius: 15px;
+}
+
+.thu-vien-anh p {
+    margin-top: 8px;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .thu-vien-anh {
+        grid-template-columns: 1fr;
+    }
+}
 }
